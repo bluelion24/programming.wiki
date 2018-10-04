@@ -1,0 +1,11 @@
+Welcome to the programming wiki!
+
+10/4/18
+Using Pipenv:
+   Replaces Pip, virtualenv and requirements.txt
+   No need to update security patches in sub-dependencies
+   Keeps all dependencies and subdependencies deterministic
+   No need for a virtualenvironment to store packages
+   Packages could share the same sub packages with diff versions such as package_a needs version>=1.0 and 
+      package_b needs version<2.0, no need to specify sub-dependency ranges
+
