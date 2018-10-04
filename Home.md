@@ -13,3 +13,9 @@ $ pipenv --python 3.6
 $ pipenv install <package> --dev (for development only)
 Ready to deploy
    $ pipenv lock (lock file enables deterministic builds), do not edit Pipfile.lock directly
+  then $ pipenv install --ignore-pipfile (locks in everything when pipenv lock was issued)
+
+To develop a project
+   $ pipenv install --dev
+Pipfile
+   Doensn't specify any subdependencies
