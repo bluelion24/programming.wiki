@@ -11,9 +11,11 @@ w? the "?" means optional, it could or could not be there
 
 **Quantifier**
 re.search('\w{1,4}'string) at least one no more than 4
+re.search("[A-Za-z{2,}]") at least twice
 
 /s white space character (tab, newline, space)
 . matches everything except \n new line
 .+ where '.' is the character set and '+' is the quantifier
+
 
 
